@@ -133,6 +133,30 @@
         </div>
 
         <div class="paper">
+          <div class="paper-title">Estimating the Electricity Use of AI and Cryptocurrency Mining</div>
+          <div class="paper-info">
+            <span class="status">Under review</span>
+          </div>
+          <button class="abstract-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? '− Hide abstract' : '+ Abstract'">+ Abstract</button>
+          <div class="paper-abstract">
+            AI and cryptocurrency mining each use as much electricity as a mid-sized country; neither reports its total. Existing estimates often assume a fixed share of revenue spent on electricity. I estimate that share from market prices and manufacturers&rsquo; efficiency ratings. A machine runs only while revenue covers its electricity bill. In crypto, revenue per hash (one mining attempt) divided by the electricity price gives the energy per hash of the least efficient running machine, which spends all its revenue on electricity. The share is all running machines&rsquo; energy per hash, estimated from those ratings, divided by that machine&rsquo;s. For AI chips, the same ratio applies per GPU-hour rented. At $0.05 per kilowatt-hour over September 2024&ndash;March 2025, the share is 52% for CPU-mined coins, 75% for GPU-mined coins, and 62% for Bitcoin&rsquo;s mining chips (ASICs). Bitcoin&rsquo;s share was 18% in 2021, a high-price year, and 34% before the 2024 halving of new coins per block, both far below the 60% often assumed. For rented H100 AI chips, retail electricity at $0.10 per kWh costs 5.5% of owners&rsquo; rental revenue. With each hardware class&rsquo;s share applied to coins whose hashrate (hashes per second) is unverifiable, mining all coins with public daily revenue uses 201 TWh annually. AI chips used 66 TWh in 2025 with servers and cooling. Carbon priced at its $190-per-tonne social cost would cut Bitcoin&rsquo;s long-run hashrate by 27&ndash;37%. H100 owners would pay the charge, 4.2% of their revenue, from earnings above the electricity bill.
+          </div>
+        </div>
+
+        <div class="paper">
+          <div class="paper-title"><a href="https://www.dropbox.com/scl/fi/nwilrjvr2wp7yhsxviv7v/hidden_logit_structure_tudon.pdf?rlkey=9ht1lqexe6oj3qmr3y35mqces&dl=0" target="_blank">The Logistic Structure of Binary Choice Models with Fixed Effects</a></div>
+          <div class="paper-info">
+            <span class="status">Under review</span> &middot;
+            <a href="https://www.dropbox.com/scl/fo/znyvcgdo0b0xicy3dd7a6/AFbe441RQQeE_i1if8tjApE?rlkey=9qh3lvrh7s5m21fcxqmzf9wz6&dl=0" target="_blank">Replication package</a> &middot;
+            <a href="https://www.dropbox.com/scl/fo/bs72ym0joz5ud64vtcdi4/ABF_NpVUKTJjfHRWKVWg6cc?rlkey=vmz261sgcdyhn0uzdx9d7dmvb&dl=0" target="_blank">xtlogitdd command</a>
+          </div>
+          <button class="abstract-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? '− Hide abstract' : '+ Abstract'">+ Abstract</button>
+          <div class="paper-abstract">
+            Every binary choice model with individual fixed effects has a hidden logistic structure. Pair time periods with discordant outcomes and difference the latent variable: the conditional likelihood is always logistic&mdash;regardless of the original error distribution. Fixed effects cancel if and only if the log-odds function is affine&mdash;a property unique to the logistic distribution. But the curvature that prevents cancellation is an identification resource: with non-logistic errors and multivariate covariates, the coefficient vector is point-identified&mdash;direction and scale. The error distribution itself is constructively recovered from the pattern of logit slopes across outcome-frequency groups, via an explicit integral formula. For the probit, a logit fit on differenced data converges to an exact scale multiple of the true parameter; a data-driven correction and bagging over random pairings yield a fast, consistent replacement for Chamberlain's conditional logit.
+          </div>
+        </div>
+
+        <div class="paper">
           <div class="paper-title"><a href="https://www.dropbox.com/scl/fi/cpmg0i19spsozw5dv83nq/speedruns.pdf?rlkey=7u1ktll9v732ncx7aoizhmuaa&dl=0" target="_blank">What Generalists Carry: Cross-Community Diffusion and Technological Breakthroughs</a></div>
           <div class="paper-info">
             <span class="status">New</span> &middot;
@@ -145,27 +169,25 @@
         </div>
 
         <div class="paper">
-          <div class="paper-title"><a href="https://www.dropbox.com/scl/fi/1fabaxvn22bekasvgfumc/fireflies_tudon.pdf?rlkey=kq9iud40seb4sjaylm322ojtx&dl=0" target="_blank">The Economics of Synchronization</a></div>
+          <div class="paper-title"><a href="https://www.dropbox.com/scl/fi/1fabaxvn22bekasvgfumc/fireflies_tudon.pdf?rlkey=kq9iud40seb4sjaylm322ojtx&dl=0" target="_blank">The Economics of Synchronization: Production Timing in Supply Chains</a></div>
           <div class="paper-info">
             <span class="status">New</span> &middot;
             <a href="https://www.dropbox.com/scl/fo/sikx0ghl6pughn12i3zyt/ACFKpMr3_qSUz5yJLBfjy98?rlkey=v7de9b54xg3zp80ul00uxyey3&dl=0" target="_blank">Replication package</a>
           </div>
           <button class="abstract-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? '− Hide abstract' : '+ Abstract'">+ Abstract</button>
           <div class="paper-abstract">
-            Production is cyclical, and intermediate inputs lose value when supplier and customer are out of phase. Forward-looking firms therefore choose production speeds that follow the Kuramoto equation, the canonical model of synchronization, with couplings proportional to observed dollar flows. Adjustment costs turn the linearized dynamics into a damped wave equation on the input&ndash;output network. The resulting filter predicts, with no free parameters, which sectors concentrate volatility at business-cycle frequencies; Domar weights rank them backwards. The same coupling generates the relation behind the trade&ndash;comovement puzzle, which standard models under-predict tenfold. A planner would eliminate nine-tenths of equilibrium phase dispersion.
+            Production comes in runs, and an input is fully usable only if it arrives at the right point of the buyer&rsquo;s run. I show that price-taking firms therefore synchronize their production: a firm runs faster when its supplier is ahead and slower when the supplier is behind. Near synchrony this rule is Kuramoto&rsquo;s equation, the standard model of coupled oscillators in physics: a firm with one supplier responds to a timing gap in proportion to the marginal waste of the gap, capitalized at the discount rate plus the rate at which the gap closes. The equation is exactly optimal, at every gap and on every network, for a class of costs that I characterize. Calibrated to the input-output accounts of 71 US industries and to manufacturers&rsquo; inventories, the model implies that supply chains synchronize fast: timing gaps halve in days to weeks. Synchronization is nonetheless inefficient, because suppliers ignore the waste that their timing causes their customers. Where goods flow one way, a planner can remove much of the equilibrium loss: up to 29% between like firms, and up to nearly all of it along long one-way rings. When changing pace is costly and firms anticipate too little, synchrony can break down into waves that pass from firm to firm, as in a traffic jam.
           </div>
         </div>
 
         <div class="paper">
-          <div class="paper-title"><a href="https://www.dropbox.com/scl/fi/nwilrjvr2wp7yhsxviv7v/hidden_logit_structure_tudon.pdf?rlkey=9ht1lqexe6oj3qmr3y35mqces&dl=0" target="_blank">The Logistic Structure of Binary Choice Models with Fixed Effects</a></div>
+          <div class="paper-title">The Welfare Value of Buyer-Revealed Pricing</div>
           <div class="paper-info">
-            <span class="status">New</span> &middot;
-            <a href="https://www.dropbox.com/scl/fo/znyvcgdo0b0xicy3dd7a6/AFbe441RQQeE_i1if8tjApE?rlkey=9qh3lvrh7s5m21fcxqmzf9wz6&dl=0" target="_blank">Replication package</a> &middot;
-            <a href="https://www.dropbox.com/scl/fo/bs72ym0joz5ud64vtcdi4/ABF_NpVUKTJjfHRWKVWg6cc?rlkey=vmz261sgcdyhn0uzdx9d7dmvb&dl=0" target="_blank">xtlogitdd command</a>
+            <span class="status">New</span>
           </div>
           <button class="abstract-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? '− Hide abstract' : '+ Abstract'">+ Abstract</button>
           <div class="paper-abstract">
-            Every binary choice model with individual fixed effects has a hidden logistic structure. Pair time periods with discordant outcomes and difference the latent variable: the conditional likelihood is always logistic&mdash;regardless of the original error distribution. Fixed effects cancel if and only if the log-odds function is affine&mdash;a property unique to the logistic distribution. But the curvature that prevents cancellation is an identification resource: with non-logistic errors and multivariate covariates, the coefficient vector is point-identified&mdash;direction and scale. The error distribution itself is constructively recovered from the pattern of logit slopes across outcome-frequency groups, via an explicit integral formula. For the probit, a logit fit on differenced data converges to an exact scale multiple of the true parameter; a data-driven correction and bagging over random pairings yield a fast, consistent replacement for Chamberlain's conditional logit.
+            A seller who posts a single price excludes every buyer whose value falls below it. Against an unknown demand curve, this exclusion can destroy almost all of the available surplus. I study an alternative the seller can run without knowing demand: pay-what-you-want, under which the buyer sets her own price and a prosocial fraction of buyers voluntarily pays above a floor. The seller&rsquo;s revenue-maximizing floor is strictly below the monopoly price, so fewer buyers are excluded and welfare rises. The central result is a distribution-free guarantee: whenever a positive fraction of surplus is voluntarily transferred, pay-what-you-want secures a strictly positive share of first-best welfare against <em>every</em> demand distribution, while posted pricing guarantees nothing. I take the model to one million transactions from Bandcamp, a marketplace where artists set a floor and buyers pay at or above it. Four in five buyers pay exactly the floor; the rest pay well above it, and these voluntary payments make up an eighth of revenue. Calibrating the share of surplus transferred from the experimental literature, the observed mechanism recovers most of first-best welfare under transparent assumptions, against a markedly lower share under the revenue-maximizing posted price.
           </div>
         </div>
 
@@ -229,7 +251,7 @@
         </div>
 
         <div class="paper">
-          <div class="paper-title"><a href="https://www.dropbox.com/s/oo02kle039l79ih/tud%C3%B3n%202019%20econ%20theory%20bull.pdf?raw=1" target="_blank">Perception, Utility and Evolution</a></div>
+          <div class="paper-title"><a href="https://www.dropbox.com/s/oo02kle039l79ih/tud%C3%B3n%202019%20econ%20theory%20bull.pdf?raw=1" target="_blank">Perception, Utility, and Evolution</a></div>
           <div class="paper-info">
             <em>Economic Theory Bulletin</em>, Volume 7, 191–208, 2019 &middot;
             <a href="https://www.dropbox.com/s/97lo5ntaz26micb/PerceptionMatlabFiles.zip?raw=1">Matlab codes</a>
@@ -247,7 +269,7 @@
         <h3>Pre-PhD</h3>
 
         <div class="paper">
-          <div class="paper-title"><a href="https://www.dropbox.com/s/omjqkw0lwl1nsj7/Tudon_2015_EconLetters.pdf?raw=1" target="_blank">Pay-What-You-Want: Because I Do Not Know How Much to Charge You</a></div>
+          <div class="paper-title"><a href="https://www.dropbox.com/s/omjqkw0lwl1nsj7/Tudon_2015_EconLetters.pdf?raw=1" target="_blank">Pay-What-You-Want Because I Do Not Know How Much to Charge You</a></div>
           <div class="paper-info">
             <em>Economics Letters</em>, Volume 137, 41–44, 2015
           </div>
